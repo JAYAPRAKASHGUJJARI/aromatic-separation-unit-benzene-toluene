@@ -54,7 +54,7 @@ in steam costs — **₹23.1 crores over 10 years**.
 - **Language:** Python 3
 - **Libraries:** NumPy, SciPy, Matplotlib, Pandas
 - **Methods:** Antoine equation, Raoult's Law, McCabe-Thiele
-- **Thermodynamic model:** NRTL (Non-Random Two Liquid)
+- **Thermodynamic model:** Ideal VLE (Raoul's Law) 
 - **Platform:** Google Colab
 
 ---
