@@ -9,8 +9,7 @@
 
 This project simulates and optimizes a benzene-toluene distillation 
 column modelling the **Aromatic Recovery Unit (ARU)** in a petroleum 
-refinery — analogous to processes at IOCL Panipat, HPCL Vizag, 
-BPCL Mumbai, and Reliance Jamnagar refineries.
+refinery
 
 ---
 
